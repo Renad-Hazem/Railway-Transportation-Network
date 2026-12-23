@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+# Packet Tracer backups
+*.pkt.bak
+*.pka.bak
+# Never commit real credentials
+*.secret
+secrets/
